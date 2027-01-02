@@ -5,12 +5,12 @@ and infrastructure automation. I spend most of my free time hacking on open sour
 
 #### 👷 Check out what I'm currently working on
 
-- [aymanbagabas/lyvu](https://github.com/aymanbagabas/lyvu) - Lyrics, song stories, and artist details for the song that plays now, in your terminal (today)
-- [aymanbagabas/scoop-bucket](https://github.com/aymanbagabas/scoop-bucket) - Scoop Bucket (3 days ago)
-- [aymanbagabas/nur](https://github.com/aymanbagabas/nur) - Ayman&#39;s Nix User Repository (3 days ago)
-- [aymanbagabas/nowplaying](https://github.com/aymanbagabas/nowplaying) - ▶ Now playing, everywhere you code. A CLI and a Rust library that show and control media players on Windows, macOS, Linux, and the BSDs. (3 days ago)
-- [aymanbagabas/homebrew-tap](https://github.com/aymanbagabas/homebrew-tap) - aymanbagabas/tap (3 days ago)
-- [aymanbagabas/uncurses](https://github.com/aymanbagabas/uncurses) - A terminal toolkit library for building UIs (4 days ago)
+- [aymanbagabas/lyvu](https://github.com/aymanbagabas/lyvu) - Lyrics, song stories, and artist details for the song that plays now, in your terminal (1 day ago)
+- [aymanbagabas/scoop-bucket](https://github.com/aymanbagabas/scoop-bucket) - Scoop Bucket (4 days ago)
+- [aymanbagabas/nur](https://github.com/aymanbagabas/nur) - Ayman&#39;s Nix User Repository (4 days ago)
+- [aymanbagabas/nowplaying](https://github.com/aymanbagabas/nowplaying) - ▶ Now playing, everywhere you code. A CLI and a Rust library that show and control media players on Windows, macOS, Linux, and the BSDs. (4 days ago)
+- [aymanbagabas/homebrew-tap](https://github.com/aymanbagabas/homebrew-tap) - aymanbagabas/tap (4 days ago)
+- [aymanbagabas/uncurses](https://github.com/aymanbagabas/uncurses) - A terminal toolkit library for building UIs (5 days ago)
 
 #### 🌱 Latest projects
 
